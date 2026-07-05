@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ReadingRoom", "ReadingRoom\ReadingRoom.vcxproj", "{F338D5B7-47AC-4160-8876-54D195FF9ECB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Debug|x64.ActiveCfg = Debug|x64
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Debug|x64.Build.0 = Debug|x64
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Debug|x86.ActiveCfg = Debug|Win32
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Debug|x86.Build.0 = Debug|Win32
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Release|x64.ActiveCfg = Release|x64
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Release|x64.Build.0 = Release|x64
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Release|x86.ActiveCfg = Release|Win32
+		{F338D5B7-47AC-4160-8876-54D195FF9ECB}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F3527B3-5F3F-4340-84F4-289AF8E142ED}
+	EndGlobalSection
+EndGlobal
